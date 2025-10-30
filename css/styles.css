@@ -1,0 +1,47 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: url(/img/bg.png);
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+h1{
+    color: green;
+}
+
+h2{
+    text-decoration: underline;  
+}
+
+div section{
+    display: flex;
+    justify-content: space-around;
+}
+
+div section article h3{
+    color: red;
+}
+
+div section article p{
+    color: blue;
+}
+
+div section article a{
+    
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+
